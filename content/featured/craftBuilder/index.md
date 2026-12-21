@@ -1,5 +1,5 @@
 ---
-date: '2'
+date: '07-08-2025'
 title: 'Craft Builder'
 cover: './craftBuilder.png'
 github: 'https://gitlab.com/michaelnarh/craft-builder'
