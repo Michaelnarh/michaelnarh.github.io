@@ -16,7 +16,7 @@ module.exports = {
     },
     {
       name: 'Linkedin',
-      url: 'https://www.linkedin.com/in/michaelnarh',
+      url: 'https://www.linkedin.com/in/michael-narh',
     },
   ],
 

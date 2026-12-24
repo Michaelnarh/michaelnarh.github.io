@@ -3,7 +3,7 @@ date: '3'
 title: 'iCapture Pixel'
 cover: './icapture.png'
 github: 'https://gitlab.com/michaelnarh/icapture'
-external: 'https://icapturepixel.com'
+external: 'https://icapturepixels.com'
 tech:
   - React
   - Typescript
